@@ -1,4 +1,4 @@
-FROM gradle:9-jdk21@sha256:6ff88c00498d0330eb2b2c23087cbcff90b12a2c5ac07c80ad55c1fe4de0d36a AS build
+FROM gradle:9-jdk21@sha256:19299915aea1616dbc8d366516f60ca5f7c0d6f150b36146c9ba00bb801e2ed2 AS build
 
 ARG OUT_DIR=/srv/final
 
